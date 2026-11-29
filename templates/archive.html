@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% from "macros.html" import card, pager %}
+{% if term %}{% set description = term.description or ((("بابەتەکانی بەشی " if kind == 'category' else "بابەتەکانی تاگی ") ~ term.name ~ " لە کوردستان تایمز.")) %}{% endif %}
+{% block ld %}
+<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"CollectionPage","name":title,"url":canonical(path),"inLanguage":"ckb"} | json | safe }}</script>
+{% endblock %}
+{% block main %}
+<div class="wrap">
+  <header class="archive-head">
+    <p class="kicker">{% if kind == 'category' %}بەش{% elif kind == 'post_tag' %}تاگ{% else %}ئەرشیف{% endif %}</p>
+    <h1>{{ term.name if term else title }}</h1>
+    {% if term and term.description %}<p class="archive-desc">{{ term.description }}</p>{% endif %}
+    <p class="muted">{{ ku_num(term.count if term else posts|length) }} بابەت</p>
+    {% if children %}<ul class="chips">{% for c in children %}<li><a href="{{ c.url }}">{{ c.name }}</a></li>{% endfor %}</ul>{% endif %}
+  </header>
+  <div class="grid grid-3">{% for p in posts %}{{ card(p, eager=loop.index <= 3) }}{% endfor %}</div>
+  {{ pager(page_num, total_pages, prev_path, next_path) }}
+</div>
+{% endblock %}

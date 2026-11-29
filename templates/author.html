@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% from "macros.html" import card, pager %}
+{% set description = author.bio[:170] if author.bio else ("بابەتەکانی " ~ author.name ~ " لە کوردستان تایمز.") %}
+{% set og_type = 'profile' %}{% if author.avatar %}{% set og_image = author.avatar.abs %}{% endif %}
+{% block ld %}
+<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"ProfilePage","url":canonical(path),
+ "mainEntity":{"@type":"Person","name":author.name,"description":author.bio or None,"url":canonical(author.path),
+ "image":author.avatar.abs if author.avatar else None,"sameAs":author.social|map(attribute=1)|list}} | json | safe }}</script>
+{% endblock %}
+{% block main %}
+<div class="wrap">
+  <header class="author-head">
+    {% if author.avatar %}<img class="avatar-xl" src="{{ author.avatar.card.src }}" alt="{{ author.name }}" width="128" height="128">{% endif %}
+    <div>
+      <p class="kicker">نووسەر</p>
+      <h1>{{ author.name }}</h1>
+      {% if author.bio %}<p class="archive-desc">{{ author.bio }}</p>{% endif %}
+      <p class="muted">{{ ku_num(author.posts|length) }} بابەت</p>
+      {% if author.social %}<ul class="chips">{% for label, href in author.social %}<li><a href="{{ href }}" rel="noopener me">{{ label }}</a></li>{% endfor %}</ul>{% endif %}
+    </div>
+  </header>
+  <div class="grid grid-3">{% for p in posts %}{{ card(p) }}{% endfor %}</div>
+  {{ pager(page_num, total_pages, prev_path, next_path) }}
+</div>
+{% endblock %}

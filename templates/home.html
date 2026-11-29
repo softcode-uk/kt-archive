@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+{% from "macros.html" import card, byline %}
+{% block body_class %}home{% endblock %}
+{% block ld %}
+<script type="application/ld+json">{{ {"@context":"https://schema.org","@graph":[
+ {"@type":"NewsMediaOrganization","@id":canonical('/#org'),"name":SITE_NAME,"alternateName":SITE_NAME_EN,"url":canonical('/'),"logo":{"@type":"ImageObject","url":LOGO_ABS},"email":CONTACT,"sameAs":["https://twitter.com/TheKRDTimes"]},
+ {"@type":"WebSite","@id":canonical('/#website'),"url":canonical('/'),"name":SITE_NAME,"inLanguage":"ckb","publisher":{"@id":canonical('/#org')}}
+]} | json | safe }}</script>
+{% endblock %}
+{% block main %}
+<h1 class="visually-hidden">{{ SITE_NAME }}: {{ SITE_NAME_EN }}</h1>
+<section class="wrap hero" aria-label="بابەتە دیارەکان">
+  <div class="hero-main">{{ card(featured[0], 'xl', eager=true) }}</div>
+  <div class="hero-side">
+    {% for p in featured[1:5] %}{{ card(p, 'sm') }}{% endfor %}
+  </div>
+</section>
+
+<div class="wrap home-grid">
+  <div class="home-main">
+    <section class="section">
+      <h2 class="section-title"><span>نوێترین بابەتەکان</span></h2>
+      <div class="grid grid-3">{% for p in latest %}{{ card(p) }}{% endfor %}</div>
+    </section>
+    {% for s in sections if s.posts %}
+    <section class="section">
+      <h2 class="section-title"><a href="{{ s.term.url }}">{{ s.term.name }}</a><a class="more" href="{{ s.term.url }}">هەمووی ←</a></h2>
+      <div class="grid grid-2">{% for p in s.posts %}{{ card(p, 'lg' if loop.first else 'md') }}{% endfor %}</div>
+    </section>
+    {% endfor %}
+    <p class="center"><a class="btn" href="{{ url_for('/archive/') }}">هەموو بابەتەکان لە ئەرشیفدا</a></p>
+  </div>
+  <aside class="sidebar">
+    <section class="box">
+      <h2 class="section-title"><span>زۆرترین خوێنراو</span></h2>
+      <ol class="ranked">
+        {% for p in popular %}
+        <li><a href="{{ p.url }}">{{ p.title }}</a>{{ byline(p) }}</li>
+        {% endfor %}
+      </ol>
+    </section>
+    <section class="box">
+      <h2 class="section-title"><span>هەرێمەکان</span></h2>
+      <ul class="chips">
+        {% for n in site.nav if n.children %}{% for c in n.children %}<li><a href="{{ c.url }}">{{ c.name }}</a></li>{% endfor %}{% endfor %}
+      </ul>
+    </section>
+  </aside>
+</div>
+{% endblock %}

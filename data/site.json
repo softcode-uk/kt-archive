@@ -1,0 +1,38 @@
+[
+ {
+  "name": "home",
+  "value": "https://kurdistantimes.org"
+ },
+ {
+  "name": "blogname",
+  "value": "کوردستان تایمز - Kurrdistan Times"
+ },
+ {
+  "name": "blogdescription",
+  "value": ""
+ },
+ {
+  "name": "posts_per_page",
+  "value": "9"
+ },
+ {
+  "name": "date_format",
+  "value": "d/m/Y"
+ },
+ {
+  "name": "permalink_structure",
+  "value": "/%year%/%monthnum%/%day%/%postname%/"
+ },
+ {
+  "name": "show_on_front",
+  "value": "page"
+ },
+ {
+  "name": "page_on_front",
+  "value": "456"
+ },
+ {
+  "name": "WPLANG",
+  "value": "ckb"
+ }
+]

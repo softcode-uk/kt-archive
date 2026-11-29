@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="ckb" dir="rtl"><head><meta charset="utf-8">
+<title>گوازرایەوە…</title>
+<link rel="canonical" href="{{ canonical(target) }}">
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url={{ url_for(target) }}">
+<script>location.replace({{ url_for(target) | json | safe }} + location.hash)</script>
+</head><body><p><a href="{{ url_for(target) }}">{{ canonical(target) }}</a></p></body></html>

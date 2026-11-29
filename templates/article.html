@@ -1,0 +1,80 @@
+{% extends "base.html" %}
+{% from "macros.html" import card, byline %}
+{% set title = p.title %}{% set description = p.description %}{% set og_type = 'article' %}
+{% set og_image = p.image.abs if p.image else SOCIAL_FALLBACK %}
+{% block body_class %}article-page{% endblock %}
+{% block meta %}
+<meta property="article:published_time" content="{{ p.iso }}">
+<meta property="article:modified_time" content="{{ p.iso_mod }}">
+{% if p.cat %}<meta property="article:section" content="{{ p.cat.name }}">{% endif %}
+{% for t in p.tags %}<meta property="article:tag" content="{{ t.name }}">
+{% endfor %}
+{% if p.author_obj %}<meta name="author" content="{{ p.author_obj.name }}">{% endif %}
+{% if p.image %}<meta property="og:image:width" content="{{ p.image.w }}"><meta property="og:image:height" content="{{ p.image.h }}">{% endif %}
+{% endblock %}
+{% block ld %}
+{% set ld = {"@context":"https://schema.org","@type":"NewsArticle","headline":p.title[:110],"description":p.description,
+  "datePublished":p.iso,"dateModified":p.iso_mod,"inLanguage":"ckb","mainEntityOfPage":canonical(p.path),
+  "image":[p.image.abs if p.image else SOCIAL_FALLBACK],"wordCount":p.plain.split()|length,
+  "author":{"@type":"Person","name":p.author_obj.name,"url":canonical(p.author_obj.path)} if p.author_obj else {"@type":"Organization","name":SITE_NAME},
+  "publisher":{"@type":"NewsMediaOrganization","name":SITE_NAME,"logo":{"@type":"ImageObject","url":LOGO_ABS}},
+  "articleSection":p.cat.name if p.cat else None,"keywords":p.tags|map(attribute='name')|list} %}
+<script type="application/ld+json">{{ ld | json | safe }}</script>
+<script type="application/ld+json">{{ crumbs_ld | json | safe }}</script>
+{% endblock %}
+{% block main %}
+<article class="article">
+  <header class="article-head wrap-narrow">
+    <nav class="crumbs" aria-label="ڕێڕەو">
+      {% for name, cpath in crumbs[:-1] %}<a href="{{ url_for(cpath) }}">{{ name }}</a>{% if not loop.last %}<span aria-hidden="true">›</span>{% endif %}{% endfor %}
+    </nav>
+    <h1 class="article-title">{{ p.title }}</h1>
+    {% if p.dek %}<p class="article-dek">{{ p.dek }}</p>{% endif %}
+    <div class="article-meta">
+      {{ byline(p, avatar=true) }}
+      <span class="read-time">{{ ku_num(p.minutes) }} خولەک خوێندنەوە</span>
+    </div>
+  </header>
+  {% if p.image %}
+  <figure class="article-hero wrap-wide">
+    <img src="{{ p.image.src }}" alt="{{ p.image.alt or p.title }}" width="{{ p.image.w }}" height="{{ p.image.h }}" fetchpriority="high" decoding="async">
+    {% if p.image.caption %}<figcaption>{{ p.image.caption }}</figcaption>{% endif %}
+  </figure>
+  {% endif %}
+  <div class="prose wrap-narrow">
+    {{ p.html | safe }}
+  </div>
+  <footer class="article-foot wrap-narrow">
+    {% if p.tags %}
+    <ul class="chips" aria-label="تاگەکان">{% for t in p.tags %}<li><a href="{{ t.url }}">#{{ t.name }}</a></li>{% endfor %}</ul>
+    {% endif %}
+    <div class="share" aria-label="هاوبەشکردن">
+      <span>هاوبەشی بکە:</span>
+      {% set u = canonical(p.path) | quote %}{% set tt = p.title | quote %}
+      <a href="https://x.com/intent/post?url={{ u }}&amp;text={{ tt }}" rel="noopener" target="_blank">X</a>
+      <a href="https://www.facebook.com/sharer/sharer.php?u={{ u }}" rel="noopener" target="_blank">Facebook</a>
+      <a href="https://t.me/share/url?url={{ u }}&amp;text={{ tt }}" rel="noopener" target="_blank">Telegram</a>
+      <a href="https://wa.me/?text={{ tt }}%20{{ u }}" rel="noopener" target="_blank">WhatsApp</a>
+    </div>
+    {% if p.author_obj and (p.author_obj.bio or p.author_obj.avatar) %}
+    <aside class="author-box">
+      {% if p.author_obj.avatar %}<img class="avatar-lg" src="{{ p.author_obj.avatar.card.src }}" alt="" width="88" height="88" loading="lazy">{% endif %}
+      <div>
+        <p class="author-box-name"><a href="{{ p.author_obj.url }}">{{ p.author_obj.name }}</a></p>
+        {% if p.author_obj.bio %}<p>{{ p.author_obj.bio }}</p>{% endif %}
+      </div>
+    </aside>
+    {% endif %}
+    <nav class="prevnext" aria-label="بابەتی تر">
+      {% if p.newer %}<a rel="prev" href="{{ p.newer.url }}"><small>نوێتر</small>{{ p.newer.title }}</a>{% else %}<span></span>{% endif %}
+      {% if p.older %}<a rel="next" href="{{ p.older.url }}"><small>کۆنتر</small>{{ p.older.title }}</a>{% endif %}
+    </nav>
+  </footer>
+</article>
+{% if related %}
+<section class="wrap section related">
+  <h2 class="section-title"><span>بابەتی پەیوەندیدار</span></h2>
+  <div class="grid grid-3">{% for r in related %}{{ card(r) }}{% endfor %}</div>
+</section>
+{% endif %}
+{% endblock %}

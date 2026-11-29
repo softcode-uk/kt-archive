@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ckb" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% set full_title = (title ~ " | " ~ SITE_NAME) if title else (SITE_NAME ~ " | " ~ SITE_NAME_EN) %}
+<title>{{ full_title }}</title>
+<meta name="description" content="{{ description | default(SITE_DESC) }}">
+<link rel="canonical" href="{{ canonical(path) }}">
+{% if noindex %}<meta name="robots" content="noindex, follow">{% else %}<meta name="robots" content="index, follow, max-image-preview:large">{% endif %}
+<meta property="og:site_name" content="{{ SITE_NAME }}">
+<meta property="og:locale" content="ckb_IQ">
+<meta property="og:title" content="{{ og_title | default(title or SITE_NAME) }}">
+<meta property="og:description" content="{{ description | default(SITE_DESC) }}">
+<meta property="og:url" content="{{ canonical(path) }}">
+<meta property="og:type" content="{{ og_type | default('website') }}">
+<meta property="og:image" content="{{ og_image | default(SOCIAL_FALLBACK) }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="{{ TWITTER }}">
+{% block meta %}{% endblock %}
+<meta name="theme-color" content="#c8102e">
+<link rel="icon" href="{{ url_for('/assets/favicon.svg') }}" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="{{ SITE_NAME }}" href="{{ url_for('/feed.xml') }}">
+<link rel="preload" href="{{ url_for('/assets/fonts/vazirmatn-arabic-wght-normal.woff2') }}" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ asset('style.css') }}">
+{% block ld %}{% endblock %}
+</head>
+<body class="{% block body_class %}{% endblock %}">
+<a class="skip" href="#main">بازدان بۆ ناوەڕۆک</a>
+<header class="masthead">
+  <div class="topbar wrap">
+    <span class="archive-flag">ئەرشیف · {{ YEAR_RANGE }}</span>
+    <nav class="topbar-links" aria-label="لینکە خێراکان">
+      <a href="{{ url_for('/archive/') }}">ئەرشیف</a>
+      <a href="{{ url_for('/%d8%af%db%95%d8%b1%d8%a8%d8%a7%d8%b1%db%95/') }}">دەربارە</a>
+      <a href="{{ url_for('/peywendy/') }}">پەیوەندی</a>
+    </nav>
+  </div>
+  <div class="brand wrap">
+    <a class="logo" href="{{ url_for('/') }}" aria-label="{{ SITE_NAME }} - سەرەکی">
+      <img src="{{ LOGO }}" alt="{{ SITE_NAME }}" width="1011" height="201">
+    </a>
+    <a class="search-btn" href="{{ url_for('/search/') }}" aria-label="گەڕان">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </a>
+  </div>
+  <nav class="mainnav" aria-label="بەشەکان">
+    <ul class="wrap">
+      <li><a href="{{ url_for('/') }}"{% if path == '/' %} aria-current="page"{% endif %}>سەرەکی</a></li>
+      {% for n in site.nav %}
+      <li><a href="{{ n.url }}">{{ n.name }}</a></li>
+      {% endfor %}
+      <li><a href="{{ url_for('/%d9%be%d8%b3%d9%be%db%86%da%95%d8%a7%d9%86%db%8c-%da%a9%d9%88%d8%b1%d8%af%d8%b3%d8%aa%d8%a7%d9%86-%d8%aa%d8%a7%db%8c%d9%85%d8%b2/') }}">نووسەران</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+{% block main %}{% endblock %}
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-grid">
+    <div>
+      <img class="footer-logo" src="{{ LOGO }}" alt="{{ SITE_NAME }}" width="1011" height="201" loading="lazy">
+      <p>{{ SITE_DESC }}</p>
+      <p class="muted">ئەم ماڵپەڕە ئەرشیفی بابەتە بڵاوکراوەکانی کوردستان تایمزە ({{ YEAR_RANGE }}). بۆ پەیوەندی: <a href="mailto:{{ CONTACT }}">{{ CONTACT }}</a></p>
+    </div>
+    <nav aria-label="بەشەکان">
+      <h2>بەشەکان</h2>
+      <ul>{% for n in site.nav %}<li><a href="{{ n.url }}">{{ n.name }}</a></li>{% endfor %}</ul>
+    </nav>
+    <nav aria-label="زیاتر">
+      <h2>زیاتر</h2>
+      <ul>
+        <li><a href="{{ url_for('/archive/') }}">ئەرشیفی تەواو</a></li>
+        <li><a href="{{ url_for('/search/') }}">گەڕان</a></li>
+        <li><a href="{{ url_for('/%d8%af%db%95%d8%b1%d8%a8%d8%a7%d8%b1%db%95/') }}">دەربارە</a></li>
+        <li><a href="{{ url_for('/%d9%be%d8%a7%d8%b1%d8%a7%d8%b3%d8%aa%d9%86%db%8c-%d8%b2%d8%a7%d9%86%db%8c%d8%a7%d8%b1%db%8c/') }}">پاراستنی زانیاری</a></li>
+        <li><a href="{{ url_for('/feed.xml') }}">RSS</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="wrap copyright">© {{ YEAR_RANGE }} {{ SITE_NAME }} · Kurdistan Times</div>
+</footer>
+{% block scripts %}{% endblock %}
+</body>
+</html>

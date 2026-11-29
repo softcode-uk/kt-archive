@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% set title = p.title %}{% set description = "نووسەران و پسپۆڕانی کوردستان تایمز." %}
+{% block main %}
+<div class="wrap">
+  <header class="archive-head"><p class="kicker">نووسەران</p><h1>{{ p.title }}</h1><p class="muted">{{ ku_num(authors|length) }} نووسەر</p></header>
+  <ul class="author-grid">
+    {% for a in authors %}
+    <li>
+      <a href="{{ a.url }}">
+        {% if a.avatar %}<img src="{{ a.avatar.card.src }}" alt="" width="96" height="96" loading="lazy">{% else %}<span class="avatar-ph" aria-hidden="true">{{ a.name[:1] }}</span>{% endif %}
+        <strong>{{ a.name }}</strong>
+        <span class="muted">{{ ku_num(a.posts|length) }} بابەت</span>
+      </a>
+    </li>
+    {% endfor %}
+  </ul>
+</div>
+{% endblock %}

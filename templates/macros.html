@@ -1,0 +1,33 @@
+{% macro byline(p, avatar=false) %}
+<div class="byline">
+  {% if avatar and p.author_obj and p.author_obj.avatar %}<img class="avatar" src="{{ p.author_obj.avatar.card.src }}" alt="" width="40" height="40" loading="lazy">{% endif %}
+  {% if p.author_obj %}<a class="author" href="{{ p.author_obj.url }}">{{ p.author_obj.name }}</a><span class="dot" aria-hidden="true">·</span>{% endif %}
+  <time datetime="{{ p.iso }}">{{ p.date_ku }}</time>
+</div>
+{% endmacro %}
+
+{% macro card(p, size='md', eager=false) %}
+<article class="card card-{{ size }}">
+  {% if p.image %}
+  <a class="card-img" href="{{ p.url }}" tabindex="-1" aria-hidden="true">
+    <img src="{{ p.image.card.src if size != 'xl' else p.image.src }}" alt="" width="{{ p.image.card.w if size != 'xl' else p.image.w }}" height="{{ p.image.card.h if size != 'xl' else p.image.h }}"{% if not eager %} loading="lazy"{% else %} fetchpriority="high"{% endif %} decoding="async">
+  </a>
+  {% endif %}
+  <div class="card-body">
+    {% if p.cat %}<a class="kicker" href="{{ p.cat.url }}">{{ p.cat.name }}</a>{% endif %}
+    <h3 class="card-title"><a href="{{ p.url }}">{{ p.title }}</a></h3>
+    {% if size in ('xl', 'lg') %}<p class="card-dek">{{ p.description }}</p>{% endif %}
+    {{ byline(p) }}
+  </div>
+</article>
+{% endmacro %}
+
+{% macro pager(page_num, total_pages, prev_path, next_path) %}
+{% if total_pages > 1 %}
+<nav class="pager" aria-label="لاپەڕەکان">
+  {% if prev_path %}<a rel="prev" href="{{ url_for(prev_path) }}">→ نوێتر</a>{% else %}<span></span>{% endif %}
+  <span class="pager-count">لاپەڕەی {{ ku_num(page_num) }} لە {{ ku_num(total_pages) }}</span>
+  {% if next_path %}<a rel="next" href="{{ url_for(next_path) }}">کۆنتر ←</a>{% else %}<span></span>{% endif %}
+</nav>
+{% endif %}
+{% endmacro %}

@@ -1,0 +1,9 @@
+_site/
+__pycache__/
+*.pyc
+.DS_Store
+# never commit raw backups or database dumps
+*.sql
+*.sql.gz
+*.tar.gz
+wp-config.php

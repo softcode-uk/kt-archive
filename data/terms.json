@@ -1,0 +1,1822 @@
+[
+ {
+  "name": "ئابوری",
+  "slug": "economics",
+  "count": 57,
+  "tt_id": 1,
+  "parent": 21,
+  "term_id": 1,
+  "taxonomy": "category",
+  "description": ""
+ },
+ {
+  "name": "ئابووری",
+  "slug": "economy",
+  "count": 29,
+  "tt_id": 3,
+  "parent": 17,
+  "term_id": 3,
+  "taxonomy": "category",
+  "description": ""
+ },
+ {
+  "name": "سیاسەت",
+  "slug": "politics",
+  "count": 49,
+  "tt_id": 4,
+  "parent": 17,
+  "term_id": 4,
+  "taxonomy": "category",
+  "description": ""
+ },
+ {
+  "name": "ئاساییش",
+  "slug": "security",
+  "count": 6,
+  "tt_id": 6,
+  "parent": 17,
+  "term_id": 6,
+  "taxonomy": "category",
+  "description": ""
+ },
+ {
+  "name": "بیروڕا",
+  "slug": "bb",
+  "count": 90,
+  "tt_id": 10,
+  "parent": 0,
+  "term_id": 10,
+  "taxonomy": "category",
+  "description": ""
+ },
+ {
+  "name": "شرۆڤە",
+  "slug": "shrove",
+  "count": 144,
+  "tt_id": 17,
+  "parent": 0,
+  "term_id": 17,
+  "taxonomy": "category",
+  "description": ""
+ },
+ {
+  "name": "کەلتور",
+  "slug": "culture",
+  "count": 33,
+  "tt_id": 19,
+  "parent": 0,
+  "term_id": 19,
+  "taxonomy": "category",
+  "description": ""
+ },
+ {
+  "name": "بەدواداچون",
+  "slug": "followup",
+  "count": 100,
+  "tt_id": 21,
+  "parent": 0,
+  "term_id": 21,
+  "taxonomy": "category",
+  "description": ""
+ },
+ {
+  "name": "توێژینەوە",
+  "slug": "research",
+  "count": 39,
+  "tt_id": 22,
+  "parent": 21,
+  "term_id": 22,
+  "taxonomy": "category",
+  "description": ""
+ },
+ {
+  "name": "چاوپێکەوتن",
+  "slug": "interviews",
+  "count": 11,
+  "tt_id": 23,
+  "parent": 21,
+  "term_id": 23,
+  "taxonomy": "category",
+  "description": ""
+ },
+ {
+  "name": "سیاسەت",
+  "slug": "politics-followup",
+  "count": 54,
+  "tt_id": 24,
+  "parent": 21,
+  "term_id": 24,
+  "taxonomy": "category",
+  "description": ""
+ },
+ {
+  "name": "ئاساییش",
+  "slug": "security-followup",
+  "count": 4,
+  "tt_id": 26,
+  "parent": 21,
+  "term_id": 26,
+  "taxonomy": "category",
+  "description": ""
+ },
+ {
+  "name": "جڤاکی",
+  "slug": "community",
+  "count": 48,
+  "tt_id": 27,
+  "parent": 21,
+  "term_id": 27,
+  "taxonomy": "category",
+  "description": ""
+ },
+ {
+  "name": "هەرێمەکان",
+  "slug": "regions",
+  "count": 3,
+  "tt_id": 28,
+  "parent": 0,
+  "term_id": 28,
+  "taxonomy": "category",
+  "description": ""
+ },
+ {
+  "name": "باشور",
+  "slug": "%d8%a8%d8%a7%d8%b4%d9%88%d8%b1",
+  "count": 77,
+  "tt_id": 30,
+  "parent": 34,
+  "term_id": 30,
+  "taxonomy": "category",
+  "description": ""
+ },
+ {
+  "name": "باکور",
+  "slug": "%d8%a8%d8%a7%da%a9%d9%88%d8%b1",
+  "count": 16,
+  "tt_id": 31,
+  "parent": 34,
+  "term_id": 31,
+  "taxonomy": "category",
+  "description": ""
+ },
+ {
+  "name": "رۆژئاڤا",
+  "slug": "%d8%b1%db%86%da%98%d8%a6%d8%a7%da%a4%d8%a7",
+  "count": 17,
+  "tt_id": 32,
+  "parent": 34,
+  "term_id": 32,
+  "taxonomy": "category",
+  "description": ""
+ },
+ {
+  "name": "کوردستان",
+  "slug": "%da%a9%d9%88%d8%b1%d8%af%d8%b3%d8%aa%d8%a7%d9%86",
+  "count": 83,
+  "tt_id": 34,
+  "parent": 28,
+  "term_id": 34,
+  "taxonomy": "category",
+  "description": ""
+ },
+ {
+  "name": "رۆژهەڵات",
+  "slug": "%d8%b1%db%86%da%98%d9%87%db%95%da%b5%d8%a7%d8%aa",
+  "count": 5,
+  "tt_id": 35,
+  "parent": 34,
+  "term_id": 35,
+  "taxonomy": "category",
+  "description": ""
+ },
+ {
+  "name": "رۆژهەڵاتی ناوەڕاست",
+  "slug": "middle-east",
+  "count": 29,
+  "tt_id": 36,
+  "parent": 28,
+  "term_id": 36,
+  "taxonomy": "category",
+  "description": ""
+ },
+ {
+  "name": "ئێران",
+  "slug": "iran",
+  "count": 4,
+  "tt_id": 37,
+  "parent": 36,
+  "term_id": 37,
+  "taxonomy": "category",
+  "description": ""
+ },
+ {
+  "name": "عێڕاق",
+  "slug": "%d8%b9%db%8e%da%95%d8%a7%d9%82",
+  "count": 28,
+  "tt_id": 38,
+  "parent": 36,
+  "term_id": 38,
+  "taxonomy": "category",
+  "description": ""
+ },
+ {
+  "name": "تورکیا",
+  "slug": "%d8%aa%d9%88%d8%b1%da%a9%db%8c%d8%a7",
+  "count": 14,
+  "tt_id": 39,
+  "parent": 36,
+  "term_id": 39,
+  "taxonomy": "category",
+  "description": ""
+ },
+ {
+  "name": "سوریا",
+  "slug": "%d8%b3%d9%88%d8%b1%db%8c%d8%a7",
+  "count": 6,
+  "tt_id": 40,
+  "parent": 36,
+  "term_id": 40,
+  "taxonomy": "category",
+  "description": ""
+ },
+ {
+  "name": "کەنداوی عەڕەبیی",
+  "slug": "%da%a9%db%95%d9%86%d8%af%d8%a7%d9%88%db%8c-%d8%b9%db%95%da%95%db%95%d8%a8%db%8c%db%8c",
+  "count": 0,
+  "tt_id": 41,
+  "parent": 36,
+  "term_id": 41,
+  "taxonomy": "category",
+  "description": ""
+ },
+ {
+  "name": "مەڵتیمیدیا",
+  "slug": "multimedia",
+  "count": 0,
+  "tt_id": 42,
+  "parent": 0,
+  "term_id": 42,
+  "taxonomy": "category",
+  "description": ""
+ },
+ {
+  "name": "ڤیدیۆ",
+  "slug": "videos",
+  "count": 0,
+  "tt_id": 43,
+  "parent": 42,
+  "term_id": 43,
+  "taxonomy": "category",
+  "description": ""
+ },
+ {
+  "name": "گرافیک",
+  "slug": "graphics",
+  "count": 1,
+  "tt_id": 44,
+  "parent": 42,
+  "term_id": 44,
+  "taxonomy": "category",
+  "description": ""
+ },
+ {
+  "name": "وێنە",
+  "slug": "images",
+  "count": 0,
+  "tt_id": 45,
+  "parent": 42,
+  "term_id": 45,
+  "taxonomy": "category",
+  "description": ""
+ },
+ {
+  "name": "فیچەرد",
+  "slug": "featured",
+  "count": 168,
+  "tt_id": 49,
+  "parent": 0,
+  "term_id": 49,
+  "taxonomy": "category",
+  "description": ""
+ },
+ {
+  "name": "یەکێتی",
+  "slug": "%db%8c%db%95%da%a9%db%8e%d8%aa%db%8c",
+  "count": 6,
+  "tt_id": 50,
+  "parent": 0,
+  "term_id": 50,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "پارتی",
+  "slug": "%d9%be%d8%a7%d8%b1%d8%aa%db%8c",
+  "count": 6,
+  "tt_id": 51,
+  "parent": 0,
+  "term_id": 51,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "لاهور شێخ جەنگی",
+  "slug": "%d9%84%d8%a7%d9%87%d9%88%d8%b1-%d8%b4%db%8e%d8%ae-%d8%ac%db%95%d9%86%da%af%db%8c",
+  "count": 1,
+  "tt_id": 52,
+  "parent": 0,
+  "term_id": 52,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "مەسرور بارزانی",
+  "slug": "%d9%85%db%95%d8%b3%d8%b1%d9%88%d8%b1-%d8%a8%d8%a7%d8%b1%d8%b2%d8%a7%d9%86%db%8c",
+  "count": 4,
+  "tt_id": 53,
+  "parent": 0,
+  "term_id": 53,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "پەکەکە",
+  "slug": "%d9%be%db%95%da%a9%db%95%da%a9%db%95",
+  "count": 8,
+  "tt_id": 54,
+  "parent": 0,
+  "term_id": 54,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "تورکیا",
+  "slug": "%d8%aa%d9%88%d8%b1%da%a9%db%8c%d8%a7",
+  "count": 12,
+  "tt_id": 55,
+  "parent": 0,
+  "term_id": 55,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "قەندیل",
+  "slug": "%d9%82%db%95%d9%86%d8%af%db%8c%d9%84",
+  "count": 2,
+  "tt_id": 56,
+  "parent": 0,
+  "term_id": 56,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "چۆمسکی",
+  "slug": "%da%86%db%86%d9%85%d8%b3%da%a9%db%8c",
+  "count": 2,
+  "tt_id": 57,
+  "parent": 0,
+  "term_id": 57,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "ئەمەریکا",
+  "slug": "%d8%a6%db%95%d9%85%db%95%d8%b1%db%8c%da%a9%d8%a7",
+  "count": 3,
+  "tt_id": 58,
+  "parent": 0,
+  "term_id": 58,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "خۆپیشاندانی ئەمەریکا",
+  "slug": "%d8%ae%db%86%d9%be%db%8c%d8%b4%d8%a7%d9%86%d8%af%d8%a7%d9%86%db%8c-%d8%a6%db%95%d9%85%db%95%d8%b1%db%8c%da%a9%d8%a7",
+  "count": 1,
+  "tt_id": 59,
+  "parent": 0,
+  "term_id": 59,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "پێشمەرگە",
+  "slug": "%d9%be%db%8e%d8%b4%d9%85%db%95%d8%b1%da%af%db%95",
+  "count": 1,
+  "tt_id": 60,
+  "parent": 0,
+  "term_id": 60,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "هەرێمی کوردستان",
+  "slug": "%d9%87%db%95%d8%b1%db%8e%d9%85%db%8c-%da%a9%d9%88%d8%b1%d8%af%d8%b3%d8%aa%d8%a7%d9%86",
+  "count": 26,
+  "tt_id": 61,
+  "parent": 0,
+  "term_id": 61,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "ڕۆژاڤا",
+  "slug": "%da%95%db%86%da%98%d8%a7%da%a4%d8%a7",
+  "count": 4,
+  "tt_id": 62,
+  "parent": 0,
+  "term_id": 62,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "کورد",
+  "slug": "%da%a9%d9%88%d8%b1%d8%af",
+  "count": 5,
+  "tt_id": 63,
+  "parent": 0,
+  "term_id": 63,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "ترەمپ",
+  "slug": "%d8%aa%d8%b1%db%95%d9%85%d9%be",
+  "count": 1,
+  "tt_id": 64,
+  "parent": 0,
+  "term_id": 64,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "ئابووری",
+  "slug": "%d8%a6%d8%a7%d8%a8%d9%88%d9%88%d8%b1%db%8c",
+  "count": 17,
+  "tt_id": 65,
+  "parent": 0,
+  "term_id": 65,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "بازاڕ",
+  "slug": "%d8%a8%d8%a7%d8%b2%d8%a7%da%95",
+  "count": 2,
+  "tt_id": 66,
+  "parent": 0,
+  "term_id": 66,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "حەشدی شەعبی",
+  "slug": "%d8%ad%db%95%d8%b4%d8%af%db%8c-%d8%b4%db%95%d8%b9%d8%a8%db%8c",
+  "count": 1,
+  "tt_id": 67,
+  "parent": 0,
+  "term_id": 67,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "مستەفا کازمی",
+  "slug": "%d9%85%d8%b3%d8%aa%db%95%d9%81%d8%a7-%da%a9%d8%a7%d8%b2%d9%85%db%8c",
+  "count": 3,
+  "tt_id": 68,
+  "parent": 0,
+  "term_id": 68,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "عێراق",
+  "slug": "%d8%b9%db%8e%d8%b1%d8%a7%d9%82",
+  "count": 12,
+  "tt_id": 69,
+  "parent": 0,
+  "term_id": 69,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "لەشکرکێشیی تورکیا",
+  "slug": "%d9%84%db%95%d8%b4%da%a9%d8%b1%da%a9%db%8e%d8%b4%db%8c%db%8c-%d8%aa%d9%88%d8%b1%da%a9%db%8c%d8%a7",
+  "count": 2,
+  "tt_id": 70,
+  "parent": 0,
+  "term_id": 70,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "ئێران",
+  "slug": "%d8%a6%db%8e%d8%b1%d8%a7%d9%86",
+  "count": 1,
+  "tt_id": 71,
+  "parent": 0,
+  "term_id": 71,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "ڕۆژهەڵاتی کوردستان",
+  "slug": "%da%95%db%86%da%98%d9%87%db%95%da%b5%d8%a7%d8%aa%db%8c-%da%a9%d9%88%d8%b1%d8%af%d8%b3%d8%aa%d8%a7%d9%86",
+  "count": 1,
+  "tt_id": 72,
+  "parent": 0,
+  "term_id": 72,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "کشتوکاڵ",
+  "slug": "%da%a9%d8%b4%d8%aa%d9%88%da%a9%d8%a7%da%b5",
+  "count": 1,
+  "tt_id": 73,
+  "parent": 0,
+  "term_id": 73,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "پەروەردە",
+  "slug": "%d9%be%db%95%d8%b1%d9%88%db%95%d8%b1%d8%af%db%95",
+  "count": 2,
+  "tt_id": 74,
+  "parent": 0,
+  "term_id": 74,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "گۆڕان",
+  "slug": "%da%af%db%86%da%95%d8%a7%d9%86",
+  "count": 2,
+  "tt_id": 75,
+  "parent": 0,
+  "term_id": 75,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "ئۆپۆزسیۆن",
+  "slug": "%d8%a6%db%86%d9%be%db%86%d8%b2%d8%b3%db%8c%db%86%d9%86",
+  "count": 1,
+  "tt_id": 76,
+  "parent": 0,
+  "term_id": 76,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "بەرهەم ساڵح",
+  "slug": "%d8%a8%db%95%d8%b1%d9%87%db%95%d9%85-%d8%b3%d8%a7%da%b5%d8%ad",
+  "count": 1,
+  "tt_id": 77,
+  "parent": 0,
+  "term_id": 77,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "ڕەگەزپەرستی",
+  "slug": "%da%95%db%95%da%af%db%95%d8%b2%d9%be%db%95%d8%b1%d8%b3%d8%aa%db%8c",
+  "count": 1,
+  "tt_id": 78,
+  "parent": 0,
+  "term_id": 78,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "کوردایەتی",
+  "slug": "%da%a9%d9%88%d8%b1%d8%af%d8%a7%db%8c%db%95%d8%aa%db%8c",
+  "count": 1,
+  "tt_id": 79,
+  "parent": 0,
+  "term_id": 79,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "کوردستان",
+  "slug": "%da%a9%d9%88%d8%b1%d8%af%d8%b3%d8%aa%d8%a7%d9%86",
+  "count": 8,
+  "tt_id": 80,
+  "parent": 0,
+  "term_id": 80,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "عەبدوڵا ئۆجەلان",
+  "slug": "%d8%b9%db%95%d8%a8%d8%af%d9%88%da%b5%d8%a7-%d8%a6%db%86%d8%ac%db%95%d9%84%d8%a7%d9%86",
+  "count": 2,
+  "tt_id": 81,
+  "parent": 0,
+  "term_id": 81,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "نەوت",
+  "slug": "%d9%86%db%95%d9%88%d8%aa",
+  "count": 4,
+  "tt_id": 82,
+  "parent": 0,
+  "term_id": 82,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "سەربەخۆیی",
+  "slug": "%d8%b3%db%95%d8%b1%d8%a8%db%95%d8%ae%db%86%db%8c%db%8c",
+  "count": 1,
+  "tt_id": 83,
+  "parent": 0,
+  "term_id": 83,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "میدیای ئەلکترۆنی",
+  "slug": "%d9%85%db%8c%d8%af%db%8c%d8%a7%db%8c-%d8%a6%db%95%d9%84%da%a9%d8%aa%d8%b1%db%86%d9%86%db%8c",
+  "count": 1,
+  "tt_id": 84,
+  "parent": 0,
+  "term_id": 84,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "تۆڕی کۆمەڵایەتی",
+  "slug": "%d8%aa%db%86%da%95%db%8c-%da%a9%db%86%d9%85%db%95%da%b5%d8%a7%db%8c%db%95%d8%aa%db%8c",
+  "count": 1,
+  "tt_id": 85,
+  "parent": 0,
+  "term_id": 85,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "فەیسبووک",
+  "slug": "%d9%81%db%95%db%8c%d8%b3%d8%a8%d9%88%d9%88%da%a9",
+  "count": 2,
+  "tt_id": 86,
+  "parent": 0,
+  "term_id": 86,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "تویتەر",
+  "slug": "%d8%aa%d9%88%db%8c%d8%aa%db%95%d8%b1",
+  "count": 1,
+  "tt_id": 87,
+  "parent": 0,
+  "term_id": 87,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "حکومەتی هەرێم",
+  "slug": "%d8%ad%da%a9%d9%88%d9%85%db%95%d8%aa%db%8c-%d9%87%db%95%d8%b1%db%8e%d9%85",
+  "count": 2,
+  "tt_id": 88,
+  "parent": 0,
+  "term_id": 88,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "گەندەڵی",
+  "slug": "%da%af%db%95%d9%86%d8%af%db%95%da%b5%db%8c",
+  "count": 2,
+  "tt_id": 89,
+  "parent": 0,
+  "term_id": 89,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "خۆپیشاندان",
+  "slug": "%d8%ae%db%86%d9%be%db%8c%d8%b4%d8%a7%d9%86%d8%af%d8%a7%d9%86",
+  "count": 3,
+  "tt_id": 90,
+  "parent": 0,
+  "term_id": 90,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "بزنس",
+  "slug": "%d8%a8%d8%b2%d9%86%d8%b3",
+  "count": 1,
+  "tt_id": 91,
+  "parent": 0,
+  "term_id": 91,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "سامانە سروشتییەکان",
+  "slug": "%d8%b3%d8%a7%d9%85%d8%a7%d9%86%db%95-%d8%b3%d8%b1%d9%88%d8%b4%d8%aa%db%8c%db%8c%db%95%da%a9%d8%a7%d9%86",
+  "count": 1,
+  "tt_id": 92,
+  "parent": 0,
+  "term_id": 92,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "نەوشیروان مستەفا",
+  "slug": "%d9%86%db%95%d9%88%d8%b4%db%8c%d8%b1%d9%88%d8%a7%d9%86-%d9%85%d8%b3%d8%aa%db%95%d9%81%d8%a7",
+  "count": 2,
+  "tt_id": 93,
+  "parent": 0,
+  "term_id": 93,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "ڕۆژهەڵاتی ناوەڕاست",
+  "slug": "%da%95%db%86%da%98%d9%87%db%95%da%b5%d8%a7%d8%aa%db%8c-%d9%86%d8%a7%d9%88%db%95%da%95%d8%a7%d8%b3%d8%aa",
+  "count": 1,
+  "tt_id": 94,
+  "parent": 0,
+  "term_id": 94,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "ئیسرائیل",
+  "slug": "%d8%a6%db%8c%d8%b3%d8%b1%d8%a7%d8%a6%db%8c%d9%84",
+  "count": 1,
+  "tt_id": 95,
+  "parent": 0,
+  "term_id": 95,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "ئەفغانستان",
+  "slug": "%d8%a6%db%95%d9%81%d8%ba%d8%a7%d9%86%d8%b3%d8%aa%d8%a7%d9%86",
+  "count": 1,
+  "tt_id": 96,
+  "parent": 0,
+  "term_id": 96,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "ژن",
+  "slug": "%da%98%d9%86",
+  "count": 2,
+  "tt_id": 97,
+  "parent": 0,
+  "term_id": 97,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "تاڵیبان",
+  "slug": "%d8%aa%d8%a7%da%b5%db%8c%d8%a8%d8%a7%d9%86",
+  "count": 1,
+  "tt_id": 98,
+  "parent": 0,
+  "term_id": 98,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "میزۆپۆتامیا",
+  "slug": "%d9%85%db%8c%d8%b2%db%86%d9%be%db%86%d8%aa%d8%a7%d9%85%db%8c%d8%a7",
+  "count": 2,
+  "tt_id": 99,
+  "parent": 0,
+  "term_id": 99,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "یانیس ڤارۆفاکیس",
+  "slug": "%db%8c%d8%a7%d9%86%db%8c%d8%b3-%da%a4%d8%a7%d8%b1%db%86%d9%81%d8%a7%da%a9%db%8c%d8%b3",
+  "count": 1,
+  "tt_id": 100,
+  "parent": 0,
+  "term_id": 100,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "کتێب",
+  "slug": "%da%a9%d8%aa%db%8e%d8%a8",
+  "count": 1,
+  "tt_id": 101,
+  "parent": 0,
+  "term_id": 101,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "ئاو",
+  "slug": "%d8%a6%d8%a7%d9%88",
+  "count": 1,
+  "tt_id": 102,
+  "parent": 0,
+  "term_id": 102,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "دیجلە",
+  "slug": "%d8%af%db%8c%d8%ac%d9%84%db%95",
+  "count": 1,
+  "tt_id": 103,
+  "parent": 0,
+  "term_id": 103,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "خوێندن",
+  "slug": "%d8%ae%d9%88%db%8e%d9%86%d8%af%d9%86",
+  "count": 1,
+  "tt_id": 104,
+  "parent": 0,
+  "term_id": 104,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "زانکۆ",
+  "slug": "%d8%b2%d8%a7%d9%86%da%a9%db%86",
+  "count": 2,
+  "tt_id": 105,
+  "parent": 0,
+  "term_id": 105,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "نەدیم زەهاوی",
+  "slug": "%d9%86%db%95%d8%af%db%8c%d9%85-%d8%b2%db%95%d9%87%d8%a7%d9%88%db%8c",
+  "count": 1,
+  "tt_id": 106,
+  "parent": 0,
+  "term_id": 106,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "باج",
+  "slug": "%d8%a8%d8%a7%d8%ac",
+  "count": 1,
+  "tt_id": 107,
+  "parent": 0,
+  "term_id": 107,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "بەریتانیا",
+  "slug": "%d8%a8%db%95%d8%b1%db%8c%d8%aa%d8%a7%d9%86%db%8c%d8%a7",
+  "count": 1,
+  "tt_id": 108,
+  "parent": 0,
+  "term_id": 108,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "مەسعود بارزانی",
+  "slug": "%d9%85%db%95%d8%b3%d8%b9%d9%88%d8%af-%d8%a8%d8%a7%d8%b1%d8%b2%d8%a7%d9%86%db%8c",
+  "count": 3,
+  "tt_id": 109,
+  "parent": 0,
+  "term_id": 109,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "سیروان بارزانی",
+  "slug": "%d8%b3%db%8c%d8%b1%d9%88%d8%a7%d9%86-%d8%a8%d8%a7%d8%b1%d8%b2%d8%a7%d9%86%db%8c",
+  "count": 1,
+  "tt_id": 110,
+  "parent": 0,
+  "term_id": 110,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "زیرەکیی دەستکرد",
+  "slug": "%d8%b2%db%8c%d8%b1%db%95%da%a9%db%8c%db%8c-%d8%af%db%95%d8%b3%d8%aa%da%a9%d8%b1%d8%af",
+  "count": 1,
+  "tt_id": 111,
+  "parent": 0,
+  "term_id": 111,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "چات جی پی تی",
+  "slug": "%da%86%d8%a7%d8%aa-%d8%ac%db%8c-%d9%be%db%8c-%d8%aa%db%8c",
+  "count": 1,
+  "tt_id": 112,
+  "parent": 0,
+  "term_id": 112,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "تەکنەلۆژیا",
+  "slug": "%d8%aa%db%95%da%a9%d9%86%db%95%d9%84%db%86%da%98%db%8c%d8%a7",
+  "count": 1,
+  "tt_id": 113,
+  "parent": 0,
+  "term_id": 113,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "سوریا",
+  "slug": "%d8%b3%d9%88%d8%b1%db%8c%d8%a7",
+  "count": 1,
+  "tt_id": 114,
+  "parent": 0,
+  "term_id": 114,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "خێرخوازی",
+  "slug": "%d8%ae%db%8e%d8%b1%d8%ae%d9%88%d8%a7%d8%b2%db%8c",
+  "count": 1,
+  "tt_id": 115,
+  "parent": 0,
+  "term_id": 115,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "بەخشین",
+  "slug": "%d8%a8%db%95%d8%ae%d8%b4%db%8c%d9%86",
+  "count": 1,
+  "tt_id": 116,
+  "parent": 0,
+  "term_id": 116,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "چین",
+  "slug": "%da%86%db%8c%d9%86",
+  "count": 1,
+  "tt_id": 117,
+  "parent": 0,
+  "term_id": 117,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "هەڵبژاردن",
+  "slug": "%d9%87%db%95%da%b5%d8%a8%da%98%d8%a7%d8%b1%d8%af%d9%86",
+  "count": 5,
+  "tt_id": 118,
+  "parent": 0,
+  "term_id": 118,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "هەدەپە",
+  "slug": "%d9%87%db%95%d8%af%db%95%d9%be%db%95",
+  "count": 1,
+  "tt_id": 119,
+  "parent": 0,
+  "term_id": 119,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "پارتی چەپی سەوز",
+  "slug": "%d9%be%d8%a7%d8%b1%d8%aa%db%8c-%da%86%db%95%d9%be%db%8c-%d8%b3%db%95%d9%88%d8%b2",
+  "count": 1,
+  "tt_id": 120,
+  "parent": 0,
+  "term_id": 120,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "ئەکەپە",
+  "slug": "%d8%a6%db%95%da%a9%db%95%d9%be%db%95",
+  "count": 2,
+  "tt_id": 121,
+  "parent": 0,
+  "term_id": 121,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "جەهەپە",
+  "slug": "%d8%ac%db%95%d9%87%db%95%d9%be%db%95",
+  "count": 2,
+  "tt_id": 122,
+  "parent": 0,
+  "term_id": 122,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "جینۆساید",
+  "slug": "%d8%ac%db%8c%d9%86%db%86%d8%b3%d8%a7%db%8c%d8%af",
+  "count": 4,
+  "tt_id": 123,
+  "parent": 0,
+  "term_id": 123,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "ئەنفال",
+  "slug": "%d8%a6%db%95%d9%86%d9%81%d8%a7%d9%84",
+  "count": 2,
+  "tt_id": 124,
+  "parent": 0,
+  "term_id": 124,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "هەڵەبجە",
+  "slug": "%d9%87%db%95%da%b5%db%95%d8%a8%d8%ac%db%95",
+  "count": 1,
+  "tt_id": 125,
+  "parent": 0,
+  "term_id": 125,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "هەژاری",
+  "slug": "%d9%87%db%95%da%98%d8%a7%d8%b1%db%8c",
+  "count": 1,
+  "tt_id": 126,
+  "parent": 0,
+  "term_id": 126,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "ئۆجەلان",
+  "slug": "%d8%a6%db%86%d8%ac%db%95%d9%84%d8%a7%d9%86",
+  "count": 1,
+  "tt_id": 127,
+  "parent": 0,
+  "term_id": 127,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "ئیکۆلۆجی",
+  "slug": "%d8%a6%db%8c%da%a9%db%86%d9%84%db%86%d8%ac%db%8c",
+  "count": 1,
+  "tt_id": 128,
+  "parent": 0,
+  "term_id": 128,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "ژینگە",
+  "slug": "%da%98%db%8c%d9%86%da%af%db%95",
+  "count": 3,
+  "tt_id": 129,
+  "parent": 0,
+  "term_id": 129,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "ژیری دەستکرد",
+  "slug": "%da%98%db%8c%d8%b1%db%8c-%d8%af%db%95%d8%b3%d8%aa%da%a9%d8%b1%d8%af",
+  "count": 1,
+  "tt_id": 130,
+  "parent": 0,
+  "term_id": 130,
+  "taxonomy": "category",
+  "description": ""
+ },
+ {
+  "name": "پۆپۆلیزم",
+  "slug": "%d9%be%db%86%d9%be%db%86%d9%84%db%8c%d8%b2%d9%85",
+  "count": 1,
+  "tt_id": 131,
+  "parent": 0,
+  "term_id": 131,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "شاسوار عەبدولواحید",
+  "slug": "%d8%b4%d8%a7%d8%b3%d9%88%d8%a7%d8%b1-%d8%b9%db%95%d8%a8%d8%af%d9%88%d9%84%d9%88%d8%a7%d8%ad%db%8c%d8%af",
+  "count": 1,
+  "tt_id": 132,
+  "parent": 0,
+  "term_id": 132,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "ڕۆژنامە",
+  "slug": "%da%95%db%86%da%98%d9%86%d8%a7%d9%85%db%95",
+  "count": 1,
+  "tt_id": 133,
+  "parent": 0,
+  "term_id": 133,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "میدیا",
+  "slug": "%d9%85%db%8c%d8%af%db%8c%d8%a7",
+  "count": 1,
+  "tt_id": 134,
+  "parent": 0,
+  "term_id": 134,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "دەوڵەت",
+  "slug": "%d8%af%db%95%d9%88%da%b5%db%95%d8%aa",
+  "count": 1,
+  "tt_id": 135,
+  "parent": 0,
+  "term_id": 135,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "بێکاری",
+  "slug": "%d8%a8%db%8e%da%a9%d8%a7%d8%b1%db%8c",
+  "count": 1,
+  "tt_id": 136,
+  "parent": 0,
+  "term_id": 136,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "مەسرەفگەرایی",
+  "slug": "%d9%85%db%95%d8%b3%d8%b1%db%95%d9%81%da%af%db%95%d8%b1%d8%a7%db%8c%db%8c",
+  "count": 1,
+  "tt_id": 137,
+  "parent": 0,
+  "term_id": 137,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "ئەشعەری",
+  "slug": "%d8%a6%db%95%d8%b4%d8%b9%db%95%d8%b1%db%8c",
+  "count": 1,
+  "tt_id": 138,
+  "parent": 0,
+  "term_id": 138,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "سەلەفی",
+  "slug": "%d8%b3%db%95%d9%84%db%95%d9%81%db%8c",
+  "count": 1,
+  "tt_id": 139,
+  "parent": 0,
+  "term_id": 139,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "کۆمەڵکوژی",
+  "slug": "%da%a9%db%86%d9%85%db%95%da%b5%da%a9%d9%88%da%98%db%8c",
+  "count": 1,
+  "tt_id": 140,
+  "parent": 0,
+  "term_id": 140,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "کۆمەڵگا",
+  "slug": "%da%a9%db%86%d9%85%db%95%da%b5%da%af%d8%a7",
+  "count": 1,
+  "tt_id": 141,
+  "parent": 0,
+  "term_id": 141,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "بەرخۆری",
+  "slug": "%d8%a8%db%95%d8%b1%d8%ae%db%86%d8%b1%db%8c",
+  "count": 1,
+  "tt_id": 142,
+  "parent": 0,
+  "term_id": 142,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "زمانی کوردی",
+  "slug": "%d8%b2%d9%85%d8%a7%d9%86%db%8c-%da%a9%d9%88%d8%b1%d8%af%db%8c",
+  "count": 1,
+  "tt_id": 143,
+  "parent": 0,
+  "term_id": 143,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "مارکس",
+  "slug": "%d9%85%d8%a7%d8%b1%da%a9%d8%b3",
+  "count": 3,
+  "tt_id": 144,
+  "parent": 0,
+  "term_id": 144,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "سۆشیالیزم",
+  "slug": "%d8%b3%db%86%d8%b4%db%8c%d8%a7%d9%84%db%8c%d8%b2%d9%85",
+  "count": 1,
+  "tt_id": 145,
+  "parent": 0,
+  "term_id": 145,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "هیوا",
+  "slug": "%d9%87%db%8c%d9%88%d8%a7",
+  "count": 1,
+  "tt_id": 146,
+  "parent": 0,
+  "term_id": 146,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "مارکسیزم",
+  "slug": "%d9%85%d8%a7%d8%b1%da%a9%d8%b3%db%8c%d8%b2%d9%85",
+  "count": 2,
+  "tt_id": 147,
+  "parent": 0,
+  "term_id": 147,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "مێژوو",
+  "slug": "%d9%85%db%8e%da%98%d9%88%d9%88",
+  "count": 1,
+  "tt_id": 148,
+  "parent": 0,
+  "term_id": 148,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "بافڵ تاڵەبانی",
+  "slug": "%d8%a8%d8%a7%d9%81%da%b5-%d8%aa%d8%a7%da%b5%db%95%d8%a8%d8%a7%d9%86%db%8c",
+  "count": 1,
+  "tt_id": 149,
+  "parent": 0,
+  "term_id": 149,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "دادگای تاوانی نێودەوڵەتی",
+  "slug": "%d8%af%d8%a7%d8%af%da%af%d8%a7%db%8c-%d8%aa%d8%a7%d9%88%d8%a7%d9%86%db%8c-%d9%86%db%8e%d9%88%d8%af%db%95%d9%88%da%b5%db%95%d8%aa%db%8c",
+  "count": 1,
+  "tt_id": 150,
+  "parent": 0,
+  "term_id": 150,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "دادگا",
+  "slug": "%d8%af%d8%a7%d8%af%da%af%d8%a7",
+  "count": 2,
+  "tt_id": 151,
+  "parent": 0,
+  "term_id": 151,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "دیموکراسی",
+  "slug": "%d8%af%db%8c%d9%85%d9%88%da%a9%d8%b1%d8%a7%d8%b3%db%8c",
+  "count": 5,
+  "tt_id": 152,
+  "parent": 0,
+  "term_id": 152,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "ئاووهەوا",
+  "slug": "%d8%a6%d8%a7%d9%88%d9%88%d9%87%db%95%d9%88%d8%a7",
+  "count": 1,
+  "tt_id": 153,
+  "parent": 0,
+  "term_id": 153,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "سەددام حسێن",
+  "slug": "%d8%b3%db%95%d8%af%d8%af%d8%a7%d9%85-%d8%ad%d8%b3%db%8e%d9%86",
+  "count": 2,
+  "tt_id": 154,
+  "parent": 0,
+  "term_id": 154,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "داعش",
+  "slug": "%d8%af%d8%a7%d8%b9%d8%b4",
+  "count": 1,
+  "tt_id": 155,
+  "parent": 0,
+  "term_id": 155,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "یەزیدی",
+  "slug": "%db%8c%db%95%d8%b2%db%8c%d8%af%db%8c",
+  "count": 1,
+  "tt_id": 156,
+  "parent": 0,
+  "term_id": 156,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "بارزانی",
+  "slug": "%d8%a8%d8%a7%d8%b1%d8%b2%d8%a7%d9%86%db%8c",
+  "count": 1,
+  "tt_id": 157,
+  "parent": 0,
+  "term_id": 157,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "گەشەی ئابووری",
+  "slug": "%da%af%db%95%d8%b4%db%95%db%8c-%d8%a6%d8%a7%d8%a8%d9%88%d9%88%d8%b1%db%8c",
+  "count": 1,
+  "tt_id": 158,
+  "parent": 0,
+  "term_id": 158,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "دادگای ئەمەریکا",
+  "slug": "%d8%af%d8%a7%d8%af%da%af%d8%a7%db%8c-%d8%a6%db%95%d9%85%db%95%d8%b1%db%8c%da%a9%d8%a7",
+  "count": 1,
+  "tt_id": 159,
+  "parent": 0,
+  "term_id": 159,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "نێچیرڤان بارزانی",
+  "slug": "%d9%86%db%8e%da%86%db%8c%d8%b1%da%a4%d8%a7%d9%86-%d8%a8%d8%a7%d8%b1%d8%b2%d8%a7%d9%86%db%8c",
+  "count": 1,
+  "tt_id": 160,
+  "parent": 0,
+  "term_id": 160,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "بەعس",
+  "slug": "%d8%a8%db%95%d8%b9%d8%b3",
+  "count": 1,
+  "tt_id": 161,
+  "parent": 0,
+  "term_id": 161,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "سیاسەت",
+  "slug": "%d8%b3%db%8c%d8%a7%d8%b3%db%95%d8%aa",
+  "count": 2,
+  "tt_id": 162,
+  "parent": 0,
+  "term_id": 162,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "حکومڕانی",
+  "slug": "%d8%ad%da%a9%d9%88%d9%85%da%95%d8%a7%d9%86%db%8c",
+  "count": 1,
+  "tt_id": 163,
+  "parent": 0,
+  "term_id": 163,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "ئیسلام",
+  "slug": "%d8%a6%db%8c%d8%b3%d9%84%d8%a7%d9%85",
+  "count": 3,
+  "tt_id": 164,
+  "parent": 0,
+  "term_id": 164,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "ئاین",
+  "slug": "%d8%a6%d8%a7%db%8c%d9%86",
+  "count": 1,
+  "tt_id": 165,
+  "parent": 0,
+  "term_id": 165,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "کۆنفیدڕاڵیزمی دیموکراتی",
+  "slug": "%da%a9%db%86%d9%86%d9%81%db%8c%d8%af%da%95%d8%a7%da%b5%db%8c%d8%b2%d9%85%db%8c-%d8%af%db%8c%d9%85%d9%88%da%a9%d8%b1%d8%a7%d8%aa%db%8c",
+  "count": 1,
+  "tt_id": 166,
+  "parent": 0,
+  "term_id": 166,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "نەوەی نوێ",
+  "slug": "%d9%86%db%95%d9%88%db%95%db%8c-%d9%86%d9%88%db%8e",
+  "count": 1,
+  "tt_id": 167,
+  "parent": 0,
+  "term_id": 167,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "سەرمایەداری",
+  "slug": "%d8%b3%db%95%d8%b1%d9%85%d8%a7%db%8c%db%95%d8%af%d8%a7%d8%b1%db%8c",
+  "count": 1,
+  "tt_id": 168,
+  "parent": 0,
+  "term_id": 168,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "خزمەتگوزاری",
+  "slug": "%d8%ae%d8%b2%d9%85%db%95%d8%aa%da%af%d9%88%d8%b2%d8%a7%d8%b1%db%8c",
+  "count": 1,
+  "tt_id": 169,
+  "parent": 0,
+  "term_id": 169,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "پەرلەمان",
+  "slug": "%d9%be%db%95%d8%b1%d9%84%db%95%d9%85%d8%a7%d9%86",
+  "count": 3,
+  "tt_id": 170,
+  "parent": 0,
+  "term_id": 170,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "حکومەت",
+  "slug": "%d8%ad%da%a9%d9%88%d9%85%db%95%d8%aa",
+  "count": 1,
+  "tt_id": 171,
+  "parent": 0,
+  "term_id": 171,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "شەڕی ناوخۆ",
+  "slug": "%d8%b4%db%95%da%95%db%8c-%d9%86%d8%a7%d9%88%d8%ae%db%86",
+  "count": 1,
+  "tt_id": 172,
+  "parent": 0,
+  "term_id": 172,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "نووسین",
+  "slug": "%d9%86%d9%88%d9%88%d8%b3%db%8c%d9%86",
+  "count": 1,
+  "tt_id": 173,
+  "parent": 0,
+  "term_id": 173,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "نووسەر",
+  "slug": "%d9%86%d9%88%d9%88%d8%b3%db%95%d8%b1",
+  "count": 1,
+  "tt_id": 174,
+  "parent": 0,
+  "term_id": 174,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "ڕۆژنامەوانی",
+  "slug": "%da%95%db%86%da%98%d9%86%d8%a7%d9%85%db%95%d9%88%d8%a7%d9%86%db%8c",
+  "count": 1,
+  "tt_id": 175,
+  "parent": 0,
+  "term_id": 175,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "وتار",
+  "slug": "%d9%88%d8%aa%d8%a7%d8%b1",
+  "count": 1,
+  "tt_id": 176,
+  "parent": 0,
+  "term_id": 176,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "بەختەوەری",
+  "slug": "%d8%a8%db%95%d8%ae%d8%aa%db%95%d9%88%db%95%d8%b1%db%8c",
+  "count": 1,
+  "tt_id": 177,
+  "parent": 0,
+  "term_id": 177,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "ئازادی",
+  "slug": "%d8%a6%d8%a7%d8%b2%d8%a7%d8%af%db%8c",
+  "count": 1,
+  "tt_id": 178,
+  "parent": 0,
+  "term_id": 178,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "ڕۆژنامەگەری",
+  "slug": "%da%95%db%86%da%98%d9%86%d8%a7%d9%85%db%95%da%af%db%95%d8%b1%db%8c",
+  "count": 1,
+  "tt_id": 179,
+  "parent": 0,
+  "term_id": 179,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "سەردەشت عوسمان",
+  "slug": "%d8%b3%db%95%d8%b1%d8%af%db%95%d8%b4%d8%aa-%d8%b9%d9%88%d8%b3%d9%85%d8%a7%d9%86",
+  "count": 1,
+  "tt_id": 180,
+  "parent": 0,
+  "term_id": 180,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "پەرلەمانی کوردستان",
+  "slug": "%d9%be%db%95%d8%b1%d9%84%db%95%d9%85%d8%a7%d9%86%db%8c-%da%a9%d9%88%d8%b1%d8%af%d8%b3%d8%aa%d8%a7%d9%86",
+  "count": 3,
+  "tt_id": 181,
+  "parent": 0,
+  "term_id": 181,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "سینەما",
+  "slug": "%d8%b3%db%8c%d9%86%db%95%d9%85%d8%a7",
+  "count": 1,
+  "tt_id": 182,
+  "parent": 0,
+  "term_id": 182,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "هونەر",
+  "slug": "%d9%87%d9%88%d9%86%db%95%d8%b1",
+  "count": 1,
+  "tt_id": 183,
+  "parent": 0,
+  "term_id": 183,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "بیرکردنەوەی ڕەخنەیی",
+  "slug": "%d8%a8%db%8c%d8%b1%da%a9%d8%b1%d8%af%d9%86%db%95%d9%88%db%95%db%8c-%da%95%db%95%d8%ae%d9%86%db%95%db%8c%db%8c",
+  "count": 1,
+  "tt_id": 184,
+  "parent": 0,
+  "term_id": 184,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "گوند",
+  "slug": "%da%af%d9%88%d9%86%d8%af",
+  "count": 1,
+  "tt_id": 185,
+  "parent": 0,
+  "term_id": 185,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "چاکسازی",
+  "slug": "%da%86%d8%a7%da%a9%d8%b3%d8%a7%d8%b2%db%8c",
+  "count": 1,
+  "tt_id": 186,
+  "parent": 0,
+  "term_id": 186,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "قەیران",
+  "slug": "%d9%82%db%95%db%8c%d8%b1%d8%a7%d9%86",
+  "count": 1,
+  "tt_id": 187,
+  "parent": 0,
+  "term_id": 187,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "دهۆک",
+  "slug": "%d8%af%d9%87%db%86%da%a9",
+  "count": 1,
+  "tt_id": 188,
+  "parent": 0,
+  "term_id": 188,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "تیرۆر",
+  "slug": "%d8%aa%db%8c%d8%b1%db%86%d8%b1",
+  "count": 1,
+  "tt_id": 189,
+  "parent": 0,
+  "term_id": 189,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "سەرکردە",
+  "slug": "%d8%b3%db%95%d8%b1%da%a9%d8%b1%d8%af%db%95",
+  "count": 1,
+  "tt_id": 190,
+  "parent": 0,
+  "term_id": 190,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "ئەرشیف",
+  "slug": "%d8%a6%db%95%d8%b1%d8%b4%db%8c%d9%81",
+  "count": 1,
+  "tt_id": 191,
+  "parent": 0,
+  "term_id": 191,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "جەلال تاڵەبانی",
+  "slug": "%d8%ac%db%95%d9%84%d8%a7%d9%84-%d8%aa%d8%a7%da%b5%db%95%d8%a8%d8%a7%d9%86%db%8c",
+  "count": 1,
+  "tt_id": 192,
+  "parent": 0,
+  "term_id": 192,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "نایەکسانی",
+  "slug": "%d9%86%d8%a7%db%8c%db%95%da%a9%d8%b3%d8%a7%d9%86%db%8c",
+  "count": 1,
+  "tt_id": 193,
+  "parent": 0,
+  "term_id": 193,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "دادپەروەری",
+  "slug": "%d8%af%d8%a7%d8%af%d9%be%db%95%d8%b1%d9%88%db%95%d8%b1%db%8c",
+  "count": 1,
+  "tt_id": 194,
+  "parent": 0,
+  "term_id": 194,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "نیۆلیبرالیزم",
+  "slug": "%d9%86%db%8c%db%86%d9%84%db%8c%d8%a8%d8%b1%d8%a7%d9%84%db%8c%d8%b2%d9%85",
+  "count": 1,
+  "tt_id": 195,
+  "parent": 0,
+  "term_id": 195,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "دەم پارتی",
+  "slug": "%d8%af%db%95%d9%85-%d9%be%d8%a7%d8%b1%d8%aa%db%8c",
+  "count": 1,
+  "tt_id": 196,
+  "parent": 0,
+  "term_id": 196,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "ئابووریی ژنان",
+  "slug": "%d8%a6%d8%a7%d8%a8%d9%88%d9%88%d8%b1%db%8c%db%8c-%da%98%d9%86%d8%a7%d9%86",
+  "count": 1,
+  "tt_id": 197,
+  "parent": 0,
+  "term_id": 197,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "کەرتی تایبەت",
+  "slug": "%da%a9%db%95%d8%b1%d8%aa%db%8c-%d8%aa%d8%a7%db%8c%d8%a8%db%95%d8%aa",
+  "count": 1,
+  "tt_id": 198,
+  "parent": 0,
+  "term_id": 198,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "پۆڵەسی بریف",
+  "slug": "%d9%be%db%86%da%b5%db%95%d8%b3%db%8c-%d8%a8%d8%b1%db%8c%d9%81",
+  "count": 1,
+  "tt_id": 199,
+  "parent": 0,
+  "term_id": 199,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "تەندروستی",
+  "slug": "%d8%aa%db%95%d9%86%d8%af%d8%b1%d9%88%d8%b3%d8%aa%db%8c",
+  "count": 1,
+  "tt_id": 200,
+  "parent": 0,
+  "term_id": 200,
+  "taxonomy": "post_tag",
+  "description": ""
+ },
+ {
+  "name": "ژنان",
+  "slug": "%da%98%d9%86%d8%a7%d9%86",
+  "count": 1,
+  "tt_id": 201,
+  "parent": 0,
+  "term_id": 201,
+  "taxonomy": "post_tag",
+  "description": ""
+ }
+]

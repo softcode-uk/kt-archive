@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% set description = "ئەرشیفی تەواوی بابەتەکانی کوردستان تایمز بەپێی ساڵ و مانگ." %}
+{% block main %}
+<div class="wrap-narrow">
+  <header class="archive-head"><p class="kicker">ئەرشیف</p><h1>{{ title }}</h1></header>
+  <nav class="year-jump" aria-label="ساڵەکان">{% for y in years %}<a href="#y{{ y.year }}">{{ ku_num(y.year) }}</a>{% endfor %}</nav>
+  {% for y in years %}
+  <section class="archive-year" id="y{{ y.year }}">
+    <h2><a href="{{ url_for('/' ~ y.year ~ '/') }}">{{ ku_num(y.year) }}</a></h2>
+    {% for m in y.months %}
+    <h3>{{ m.name }}</h3>
+    <ul class="archive-list">
+      {% for p in m.posts %}<li><time datetime="{{ p.iso }}">{{ ku_num(p.dt.day) }}</time><a href="{{ p.url }}">{{ p.title }}</a>{% if p.author_obj %}<span class="muted"> · {{ p.author_obj.name }}</span>{% endif %}</li>{% endfor %}
+    </ul>
+    {% endfor %}
+  </section>
+  {% endfor %}
+</div>
+{% endblock %}

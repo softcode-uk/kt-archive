@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% set noindex = true %}
+{% block main %}
+<div class="wrap-narrow">
+  <header class="archive-head"><h1>گەڕان لە ئەرشیفدا</h1></header>
+  <form class="search-form" role="search" action="" onsubmit="return false">
+    <label class="visually-hidden" for="q">گەڕان</label>
+    <input id="q" name="q" type="search" placeholder="ناونیشان، نووسەر، تاگ یان وشەیەک بنووسە…" autocomplete="off" autofocus>
+  </form>
+  <p id="search-status" class="muted" aria-live="polite"></p>
+  <ol id="results" class="search-results"></ol>
+</div>
+{% endblock %}
+{% block scripts %}<script src="{{ asset('search.js') }}" data-index="{{ url_for('/search-index.json') }}" defer></script>{% endblock %}

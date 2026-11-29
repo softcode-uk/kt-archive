@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% from "macros.html" import card %}
+{% set noindex = true %}
+{% block main %}
+<div class="wrap">
+  <header class="archive-head center"><p class="kicker">٤٠٤</p><h1>ئەم لاپەڕەیە نەدۆزرایەوە</h1>
+    <p><a class="btn" href="{{ url_for('/search/') }}">گەڕان لە ئەرشیفدا</a> <a class="btn btn-ghost" href="{{ url_for('/') }}">سەرەکی</a></p></header>
+  <div class="grid grid-3">{% for p in latest %}{{ card(p) }}{% endfor %}</div>
+</div>
+{% endblock %}

@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% set title = p.title %}{% set description = p.description %}
+{% block main %}
+<article class="article">
+  <header class="article-head wrap-narrow"><h1 class="article-title">{{ p.title }}</h1></header>
+  <div class="prose wrap-narrow">{{ p.html | safe }}</div>
+</article>
+{% endblock %}
