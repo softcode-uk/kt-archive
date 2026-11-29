@@ -28,8 +28,8 @@ jobs:
         uses: actions/configure-pages@v5
       - name: Build site
         env:
-          # where the site is served (github.io project URL now, custom domain later)
-          SITE_URL: ${{ vars.SITE_URL || steps.pages.outputs.base_url }}
+          # where the site is served (custom domain, writes CNAME)
+          SITE_URL: ${{ vars.SITE_URL || 'https://kurdistantimes.org' }}
           # canonical origin for SEO; stays the original domain
           CANONICAL_URL: ${{ vars.CANONICAL_URL || 'https://kurdistantimes.org' }}
         run: python tools/build.py

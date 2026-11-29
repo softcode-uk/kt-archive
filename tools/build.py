@@ -4,7 +4,7 @@
     python3 tools/build.py            # builds into _site/
 
 Environment:
-    SITE_URL       where the site is served (default https://softcode-uk.github.io/kt-archive)
+    SITE_URL       where the site is served (default https://kurdistantimes.org)
     CANONICAL_URL  canonical origin used in <link rel=canonical>, sitemap, feeds (default https://kurdistantimes.org)
 """
 import datetime as dt
@@ -28,7 +28,7 @@ from content import Rewriter, clean_html, excerpt  # noqa: E402
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 DATA, STATIC, TPL, OUT = (os.path.join(ROOT, d) for d in ("data", "static", "templates", "_site"))
 
-SITE_URL = os.environ.get("SITE_URL", "https://softcode-uk.github.io/kt-archive").rstrip("/")
+SITE_URL = os.environ.get("SITE_URL", "https://kurdistantimes.org").rstrip("/")
 CANONICAL = os.environ.get("CANONICAL_URL", "https://kurdistantimes.org").rstrip("/")
 BASE = urllib.parse.urlparse(SITE_URL).path.rstrip("/")
 
@@ -473,6 +473,13 @@ def write_sitemap(urls):
     with open(os.path.join(OUT, "sitemap.xml"), "w", encoding="utf8") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n'
                 '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + body + "\n</urlset>\n")
+    # the old Yoast sitemap URLs (registered in Search Console) keep working as an index
+    index = ('<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+             f"  <sitemap><loc>{CANONICAL}/sitemap.xml</loc></sitemap>\n</sitemapindex>\n")
+    for name in ("sitemap_index.xml", "post-sitemap.xml", "page-sitemap.xml", "category-sitemap.xml",
+                 "post_tag-sitemap.xml", "author-sitemap.xml"):
+        with open(os.path.join(OUT, name), "w", encoding="utf8") as f:
+            f.write(index)
 
 
 if __name__ == "__main__":

@@ -34,14 +34,13 @@ python3 -m http.server 8000 -d _site
 
 ## Deploy
 
-Pushing to `main` runs `.github/workflows/pages.yml`, which builds and deploys to GitHub Pages
-(Settings → Pages → Source: **GitHub Actions**).
+The site is served at **https://kurdistantimes.org** from GitHub Pages. Pushing to `main` runs
+`.github/workflows/pages.yml`, which builds and deploys (Settings → Pages → Source: **GitHub Actions**, custom
+domain `kurdistantimes.org`). The build writes `CNAME`, and all URLs match the original WordPress site.
 
 | Variable (Settings → Variables → Actions) | Default | Purpose |
 | --- | --- | --- |
-| `SITE_URL` | the Pages URL (`https://softcode-uk.github.io/kt-archive`) | where the site is served; sets the base path |
+| `SITE_URL` | `https://kurdistantimes.org` | where the site is served; sets the base path |
 | `CANONICAL_URL` | `https://kurdistantimes.org` | canonical origin for search engines |
 
-**Moving the domain over** once the WordPress server is retired: set `SITE_URL=https://kurdistantimes.org`,
-add the custom domain in Settings → Pages, and point DNS at GitHub Pages. The build writes `CNAME` automatically,
-and because the URLs are unchanged, search rankings carry over.
+To preview on the `github.io` project URL instead, set `SITE_URL=https://softcode-uk.github.io/kt-archive`.
