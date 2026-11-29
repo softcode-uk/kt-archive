@@ -34,13 +34,29 @@ python3 -m http.server 8000 -d _site
 
 ## Deploy
 
-The site is served at **https://kurdistantimes.org** from GitHub Pages. Pushing to `main` runs
-`.github/workflows/pages.yml`, which builds and deploys (Settings → Pages → Source: **GitHub Actions**, custom
-domain `kurdistantimes.org`). The build writes `CNAME`, and all URLs match the original WordPress site.
+The site is live at **https://kurdistantimes.org**, served by GitHub Pages. It replaced the WordPress site, and
+all URLs match the original. Pushing to `main` runs `.github/workflows/pages.yml`, which builds and deploys.
+Changes are live within a minute or two.
 
-| Variable (Settings → Variables → Actions) | Default | Purpose |
+GitHub settings:
+
+- **Settings → Pages:** Source **GitHub Actions**, custom domain `kurdistantimes.org`, **Enforce HTTPS** on.
+  With Actions deploys, the domain comes from this setting, not from the `CNAME` file in the build.
+- **Settings → Variables → Actions** (optional; leave unset in normal use):
+
+  | Variable | Default | Purpose |
+  | --- | --- | --- |
+  | `SITE_URL` | `https://kurdistantimes.org` | where the site is served; sets the base path |
+  | `CANONICAL_URL` | `https://kurdistantimes.org` | canonical origin for search engines |
+
+DNS is on Cloudflare, with all records set to **DNS only (grey cloud)**:
+
+| Type | Name | Value |
 | --- | --- | --- |
-| `SITE_URL` | `https://kurdistantimes.org` | where the site is served; sets the base path |
-| `CANONICAL_URL` | `https://kurdistantimes.org` | canonical origin for search engines |
+| A | `@` | `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153` |
+| CNAME | `www` | `softcode-uk.github.io` |
 
-To preview on the `github.io` project URL instead, set `SITE_URL=https://softcode-uk.github.io/kt-archive`.
+GitHub issues and renews the HTTPS certificate (Let's Encrypt) itself. Turning the Cloudflare proxy on can block
+renewal. If you ever do turn it on, set SSL/TLS mode to **Full**, not Flexible.
+
+To preview changes before pushing, use the local build above. The `github.io` URL now redirects to the domain.
